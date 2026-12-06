@@ -1,0 +1,37 @@
+// Bot chat for korean: the words bots understand when a player types them, and the lines bots say.
+// UTF-8. One entry per line: a key, a space, then the text. Lines starting with // are comments.
+//
+// hear_follow, hear_stop, hear_everyone: words and phrases bots understand, from the files of every language, so a
+// player may write in any of them. A traitor asks the traitor bots in team chat to follow them (hear_follow), to
+// stop (hear_stop), and makes the request for all of them (hear_everyone). A living player's message that names a
+// player and calls them a traitor (hear_traitor), suspicious (hear_suspicious) or innocent (hear_innocent) counts like
+// the matching quick chat call, unless it has a negation (hear_not). Case and punctuation do not matter. Words in
+// Latin, Cyrillic or Greek letters match only as whole words, Chinese, Japanese and Korean words anywhere.
+//
+// The other keys are lines bots say when ttt_bot_chat_language is this language. Each key may have any number of
+// lines and a bot picks one at random. {name} becomes a player's name. An event with no lines here uses the English
+// ones. See bot_chat_english.txt for every key.
+
+hear_follow 따라와
+hear_follow 따라 와
+hear_follow 따라오세요
+hear_follow 같이 가
+hear_stop 멈춰
+hear_stop 기다려
+hear_stop 거기 있어
+hear_everyone 다들
+hear_everyone 모두
+hear_traitor kos
+hear_traitor 배신자
+hear_traitor 반역자
+hear_traitor 범인
+hear_suspicious 수상해
+hear_suspicious 수상한
+hear_suspicious 의심
+hear_suspicious sus
+hear_innocent 무죄
+hear_innocent 결백
+hear_innocent 믿을
+hear_not 아니
+hear_not 아냐
+hear_not 않

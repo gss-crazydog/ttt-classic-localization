@@ -1,0 +1,282 @@
+// Bot chat for english: the words bots understand when a player types them, and the lines bots say.
+// UTF-8. One entry per line: a key, a space, then the text. Lines starting with // are comments.
+// This is the source file for the translations, every key is listed here.
+//
+// hear_follow, hear_stop, hear_everyone: words and phrases bots understand, from the files of every language, so a
+// player may write in any of them. A traitor asks the traitor bots in team chat to follow them (hear_follow), to
+// stop (hear_stop), and makes the request for all of them (hear_everyone). A living player's message that names a
+// player and calls them a traitor (hear_traitor), suspicious (hear_suspicious) or innocent (hear_innocent) counts like
+// the matching quick chat call, unless it has a negation (hear_not). Case and punctuation do not matter. Words in
+// Latin, Cyrillic or Greek letters match only as whole words, Chinese, Japanese and Korean words anywhere.
+//
+// The other keys are lines bots say when ttt_bot_chat_language is this language. Each key may have any number of
+// lines and a bot picks one at random. {name} becomes a player's name. An event with no lines in a language uses
+// the English ones. Write them the way players type: short, casual, often lower case.
+
+hear_follow follow
+hear_follow follow me
+hear_follow with me
+hear_follow come
+hear_follow come with me
+hear_stop stop
+hear_stop stay
+hear_stop wait
+hear_stop go away
+hear_everyone all
+hear_everyone everyone
+hear_everyone guys
+hear_traitor kos
+hear_traitor traitor
+hear_traitor is t
+hear_traitor its t
+hear_traitor killer
+hear_traitor shot me
+hear_traitor killed
+hear_suspicious sus
+hear_suspicious suspicious
+hear_suspicious sketchy
+hear_innocent innocent
+hear_innocent inno
+hear_innocent clear
+hear_innocent cleared
+hear_innocent trust
+hear_innocent trusted
+hear_not not
+hear_not isnt
+hear_not isn t
+hear_not dont
+hear_not don t
+hear_not never
+
+// A few bots greet the others as the round starts.
+round_start gl
+round_start good luck all
+round_start glhf
+round_start alright lets go
+round_start who wants to stick together
+round_start here we go again
+round_start gl everyone
+round_start ok lets do this
+round_start dont shoot me pls
+round_start i swear if i die first again
+round_start anyone wanna team up
+round_start ok this round im actually paying attention
+round_start gl dont die
+round_start stick together this time ok
+round_start hf
+round_start lets gooo
+round_start ok be cool everyone
+round_start here we go
+
+// An innocent bot killed someone it took for a traitor.
+kill got one
+kill got him
+kill thats one down
+kill {name} was the traitor btw
+kill nice try {name}
+kill got {name}
+kill {name} down
+kill bye {name}
+kill saw {name} do it, dealt with
+kill {name} had it coming
+kill one less traitor
+kill called it
+kill lol {name} really thought
+kill {name} was shooting people, handled it
+kill caught {name} red handed
+kill that's {name} sorted
+
+// The bot was killed. Only the dead read it.
+death rip
+death welp
+death didnt see that coming lol
+death gg me
+death well that was quick
+death bruh
+death ok then
+death ouch
+death rip me
+death i didnt even get to do anything
+death lol
+death who even was that
+death classic
+death that was my fault tbh
+death cool cool cool
+death dead already lol
+death i blinked
+
+// The same, from a bot that is already angry.
+death_angry are you serious
+death_angry again??
+death_angry this is so dumb
+death_angry every single round
+death_angry bro what
+death_angry how is that fair
+death_angry cmon man
+death_angry seriously?? again
+death_angry i literally did nothing
+death_angry first one dead again, love that
+death_angry whatever
+death_angry wtf was that
+death_angry im always first lol
+death_angry this game hates me
+
+// The bot's team won or lost the round.
+win gg
+win ez
+win nice one guys
+win gg wp
+win ggs
+win gg all
+win lets goo
+win wp everyone
+win that was close ngl
+win gg that was fun
+win nice
+win called it
+win gg one more
+loss gg
+loss damn
+loss close one
+loss next round
+loss gg wp
+loss ggs
+loss ah well
+loss rip
+loss gg we were so close
+loss unlucky
+loss nah that was rough
+loss fair enough
+loss gg next one
+loss oof
+
+// The bot is getting bored or angry.
+bored this map is so quiet
+bored anyone even alive out there
+bored im so bored
+bored is anything happening
+bored so quiet lol
+bored anyone wanna do something
+bored been walking in circles for ages
+bored where is everyone
+bored hello?
+bored just me then
+bored nothing ever happens on this map
+angry im so done with this
+angry why is it always me
+angry ugh
+angry this is getting old
+angry cmon
+angry i swear man
+angry im losing it
+angry can i get one good round pls
+angry not again
+angry this game man
+angry ok im actually mad now
+
+// The bot leaves out of boredom or anger.
+leave_bored gtg, cya
+leave_bored ok im out, later
+leave_bored kinda bored, gonna head out
+leave_bored gtg dinner
+leave_bored ok thats enough for me, cya
+leave_bored gn all
+leave_bored im off, later all
+leave_bored cya guys
+leave_bored time for bed, gn
+leave_bored ok bye
+leave_angry im done
+leave_angry ok im rage quitting, bye
+leave_angry nope im out
+leave_angry im out
+leave_angry whatever, bye
+leave_angry not dealing with this, bye
+leave_angry done. bye
+leave_angry ok im done for today
+leave_angry this server man. bye
+
+// Team chat between traitors.
+plan_gather lets meet up first
+plan_gather group up with me
+plan_gather meet me first then we go
+plan_gather come to me first
+plan_gather lets stick together for a bit
+plan_gather regroup then we go
+plan_plant ill plant the c4
+plan_plant got c4, setting it up
+plan_plant planting, keep away from it
+plan_plant c4 going down
+plan_plant setting up c4 somewhere quiet
+plan_plant gonna plant, cover me
+plan_plant bomb going down, dont walk past it
+follow_ok ok
+follow_ok coming
+follow_ok on my way
+follow_ok omw
+follow_ok right behind you
+follow_ok k
+follow_ok sure, coming
+follow_ok yep
+follow_ok ok lead the way
+follow_ok following
+stop_ok ok
+stop_ok sure
+stop_ok k
+stop_ok fine
+stop_ok ok splitting up
+stop_ok got it, doing my own thing
+
+// What the bot thinks of {name}. Others read these like a typed call, so a line has to use one of the words above:
+// opinion_trust a hear_innocent word, opinion_sus a hear_suspicious word. Traitor bots say them to mislead too.
+// Neither may use a hear_not word or a hear_traitor word, in any language, or the call is read wrong or not at all.
+opinion_trust i trust {name}
+opinion_trust {name} is clear
+opinion_trust {name} seems inno to me
+opinion_trust {name} been with me, trust em
+opinion_trust {name} is cleared
+opinion_trust {name} is inno
+opinion_trust {name} inno, been with me
+opinion_trust {name} is clean
+opinion_trust i'd trust {name}
+opinion_trust pretty sure {name} is inno
+opinion_trust {name} has been clean all round
+opinion_trust {name} clear, was with me the whole time
+opinion_trust vouching for {name}, clear
+opinion_trust {name} is trusted
+opinion_sus {name} is acting sus
+opinion_sus {name} seems sus
+opinion_sus keep an eye on {name}, sus
+opinion_sus anyone else think {name} is sus or just me
+opinion_sus {name} kinda sus ngl
+opinion_sus {name} is being sketchy
+opinion_sus watch {name}, sketchy
+opinion_sus {name} sus
+opinion_sus i suspect {name}
+opinion_sus idk {name} seems suspicious
+opinion_sus {name} was acting weird, sus
+opinion_sus {name} acting real sketchy rn
+opinion_sus lowkey sus on {name}
+opinion_sus eyes on {name}, sus
+
+// Shut in somewhere (a jail cell), and going to let {name} out.
+trapped can someone let me out?
+trapped i'm stuck in here
+trapped hello? open the door pls
+trapped get me out of here
+trapped um im locked in
+trapped anyone? im stuck
+trapped let me out pls
+trapped who locked me in here
+trapped door pls
+trapped im trapped lol help
+trapped can someone press the button
+trapped help im stuck
+rescue hang on {name}, getting the door
+rescue ill get you out {name}
+rescue on it {name}
+rescue coming {name}
+rescue sec {name}
+rescue got you {name}
+rescue hold on {name}
+rescue ok {name} one sec
+rescue omw {name}, hang tight

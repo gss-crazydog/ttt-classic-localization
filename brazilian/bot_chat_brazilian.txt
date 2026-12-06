@@ -1,0 +1,41 @@
+// Bot chat for brazilian: the words bots understand when a player types them, and the lines bots say.
+// UTF-8. One entry per line: a key, a space, then the text. Lines starting with // are comments.
+//
+// hear_follow, hear_stop, hear_everyone: words and phrases bots understand, from the files of every language, so a
+// player may write in any of them. A traitor asks the traitor bots in team chat to follow them (hear_follow), to
+// stop (hear_stop), and makes the request for all of them (hear_everyone). A living player's message that names a
+// player and calls them a traitor (hear_traitor), suspicious (hear_suspicious) or innocent (hear_innocent) counts like
+// the matching quick chat call, unless it has a negation (hear_not). Case and punctuation do not matter. Words in
+// Latin, Cyrillic or Greek letters match only as whole words, Chinese, Japanese and Korean words anywhere.
+//
+// The other keys are lines bots say when ttt_bot_chat_language is this language. Each key may have any number of
+// lines and a bot picks one at random. {name} becomes a player's name. An event with no lines here uses the English
+// ones. See bot_chat_english.txt for every key.
+
+hear_follow me siga
+hear_follow me segue
+hear_follow me sigam
+hear_follow comigo
+hear_follow vem
+hear_follow venham
+hear_stop pare
+hear_stop fica
+hear_stop fique
+hear_stop espere
+hear_stop esperem
+hear_everyone todos
+hear_everyone galera
+hear_traitor kos
+hear_traitor traidor
+hear_traitor traidora
+hear_traitor assassino
+hear_suspicious suspeito
+hear_suspicious suspeita
+hear_suspicious sus
+hear_innocent inocente
+hear_innocent limpo
+hear_innocent confiável
+hear_innocent confiavel
+hear_not não
+hear_not nao
+hear_not nunca
