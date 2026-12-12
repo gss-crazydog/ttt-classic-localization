@@ -6,12 +6,18 @@
 // player may write in any of them. A traitor asks the traitor bots in team chat to follow them (hear_follow), to
 // stop (hear_stop), and makes the request for all of them (hear_everyone). A living player's message that names a
 // player and calls them a traitor (hear_traitor), suspicious (hear_suspicious) or innocent (hear_innocent) counts like
-// the matching quick chat call, unless it has a negation (hear_not). Case and punctuation do not matter. Words in
+// the matching quick chat call, unless it has a negation (hear_not). A message asking who is alive (hear_alive) counts
+// like the quick chat "Anyone still alive?", and bots answer it. Case and punctuation do not matter. Words in
 // Latin, Cyrillic or Greek letters match only as whole words, Chinese, Japanese and Korean words anywhere.
 //
 // The other keys are lines bots say when ttt_bot_chat_language is this language. Each key may have any number of
 // lines and a bot picks one at random. {name} becomes a player's name. An event with no lines in a language uses
 // the English ones. Write them the way players type: short, casual, often lower case.
+//
+// A key may end in @hothead, @nice or @tryhard: lines for bots of that kind (an angry sort, a friendly one, one who
+// plays to win). Such a bot uses them a little over half the time, and the plain lines otherwise and in a language
+// that has none for it. An event always needs plain lines. Bots also type some lines in lower case, without the full
+// stop, or with a typo, in every language.
 
 hear_follow follow
 hear_follow follow me
@@ -47,6 +53,16 @@ hear_not isn t
 hear_not dont
 hear_not don t
 hear_not never
+hear_alive life check
+hear_alive lifecheck
+hear_alive lc
+hear_alive who is alive
+hear_alive whos alive
+hear_alive who s alive
+hear_alive anyone alive
+hear_alive anybody alive
+hear_alive who s left
+hear_alive whos left
 
 // A few bots greet the others as the round starts.
 round_start gl
@@ -67,6 +83,18 @@ round_start hf
 round_start lets gooo
 round_start ok be cool everyone
 round_start here we go
+round_start ok who's sus already
+round_start nobody touch me
+round_start lets see who it is this time
+round_start@hothead dont even look at me
+round_start@hothead if someone shoots me first im kosing everyone
+round_start@hothead lets get this over with
+round_start@nice good luck everyone, have fun
+round_start@nice hey all, glhf
+round_start@nice stay safe out there
+round_start@tryhard call out everything you see
+round_start@tryhard stay in pairs, no solo walks
+round_start@tryhard watch the doors and the vents
 
 // An innocent bot killed someone it took for a traitor.
 kill got one
@@ -85,6 +113,16 @@ kill lol {name} really thought
 kill {name} was shooting people, handled it
 kill caught {name} red handed
 kill that's {name} sorted
+kill {name} is done
+kill not today {name}
+kill@hothead thats what you get {name}
+kill@hothead shouldve stayed home {name}
+kill@hothead easy
+kill@nice sorry {name}, you were the traitor
+kill@nice gg {name}
+kill@tryhard {name} down, check the body
+kill@tryhard confirmed {name}, keep your eyes open
+kill@tryhard one down, who's next
 
 // The bot was killed. Only the dead read it.
 death rip
@@ -104,6 +142,15 @@ death that was my fault tbh
 death cool cool cool
 death dead already lol
 death i blinked
+death well i tried
+death never saw them
+death@hothead are you kidding me
+death@hothead oh come on
+death@hothead that was so cheap
+death@nice nice shot whoever that was
+death@nice gg, good luck guys
+death@tryhard didnt see where that came from
+death@tryhard wasnt even looking that way, my bad
 
 // The same, from a bot that is already angry.
 death_angry are you serious
@@ -135,6 +182,12 @@ win gg that was fun
 win nice
 win called it
 win gg one more
+win@hothead ez
+win@hothead told you
+win@nice gg everyone, well played
+win@nice that was fun, gg
+win@tryhard clean round
+win@tryhard gg, good calls everyone
 loss gg
 loss damn
 loss close one
@@ -149,6 +202,12 @@ loss nah that was rough
 loss fair enough
 loss gg next one
 loss oof
+loss@hothead whatever
+loss@hothead how did we lose that
+loss@nice gg, they played well
+loss@nice gg, next one's ours
+loss@tryhard we should have stuck together
+loss@tryhard too many solo walks, gg
 
 // The bot is getting bored or angry.
 bored this map is so quiet
@@ -280,3 +339,219 @@ rescue got you {name}
 rescue hold on {name}
 rescue ok {name} one sec
 rescue omw {name}, hang tight
+
+// An innocent bot found an armed C4, starts defusing it, or defused it. A traitor bot armed its C4 (team chat).
+bomb_spotted c4 here
+bomb_spotted theres a bomb here
+bomb_spotted found a c4
+bomb_spotted bomb over here!
+bomb_spotted uh guys theres c4 here
+bomb_spotted c4 planted here, careful
+bomb_spotted someone planted a bomb here
+bomb_spotted bomb, stay back
+bomb_defusing defusing, stay back
+bomb_defusing trying to defuse this
+bomb_defusing ok here goes, wish me luck
+bomb_defusing defusing the c4
+bomb_defusing gonna try to defuse it
+bomb_defusing pray for me
+bomb_defused defused
+bomb_defused bomb defused
+bomb_defused c4 is done
+bomb_defused got the bomb
+bomb_defused phew, defused
+bomb_defused defused it, we good
+bomb_defused bomb's dead
+bomb_armed c4 is down
+bomb_armed bomb planted
+bomb_armed c4 armed, stay clear
+bomb_armed planted, dont go near it
+bomb_armed bomb is ticking
+bomb_armed c4 set, keep them away from it
+
+// A moment after the bot joined the server.
+join hi
+join hey all
+join hello
+join yo
+join hey everyone
+join sup
+join hi guys
+join evening all
+join@nice hey everyone, how's it going
+join@tryhard hey, what map is this
+
+// Now and then from a living bot, or from a dead one (only the dead read it). {name} is a living player.
+idle anyone got a spare shotgun
+idle this map is way bigger than i remember
+idle where is everyone
+idle quiet round
+idle i havent seen anyone in ages
+idle {name} where are you
+idle anyone seen {name}
+idle {name} what are you up to
+idle anyone near the spawn
+idle so whos it gonna be
+idle i dont trust anyone this round
+idle im just gonna stand here
+idle has anyone found a body yet
+idle@hothead if anyone follows me im shooting
+idle@hothead stop walking behind me
+idle@nice anyone wanna stick together
+idle@nice {name} want to team up
+idle@tryhard keep your eyes on the doors
+idle@tryhard {name} stay where i can see you
+idle@tryhard call out if you see a body
+idle_dead rip
+idle_dead i knew it was them
+idle_dead watching {name} now
+idle_dead {name} is doing great lol
+idle_dead come on {name}
+idle_dead this is painful to watch
+idle_dead {name} turn around
+idle_dead they're right behind you {name}
+idle_dead so who killed who
+idle_dead anyone else bored
+idle_dead i want a rematch
+idle_dead@hothead i was so right about them
+idle_dead@nice gl {name}, you got this
+
+// {name} has stood right next to the bot for a while.
+back_off {name} back off a bit
+back_off {name} personal space pls
+back_off {name} why are you so close
+back_off can you not stand on me {name}
+back_off {name} you're kinda close
+back_off {name} a little space please
+back_off@hothead {name} get off me
+back_off@hothead {name} back off or i shoot
+back_off@nice {name} could you give me some room
+back_off@tryhard {name} spread out, dont bunch up
+
+// The bot goes to see what a noise was.
+noise what was that
+noise did anyone hear that
+noise uh what was that
+noise that didnt sound good
+noise checking that out
+noise heard something over there
+noise anyone else hear that
+noise going to check that noise
+
+// Team chat between traitors: going after {name}, going about alone, and backing up the human traitor {name}.
+plan_stalk ill take {name}
+plan_stalk {name} is mine
+plan_stalk im on {name}
+plan_stalk going after {name}
+plan_stalk following {name}, ill get them alone
+plan_stalk leave {name} to me
+plan_roam ill roam
+plan_roam doing my own thing, call if you need me
+plan_roam im just gonna walk around
+plan_roam ill find someone alone
+plan_roam roaming, ping me if you need help
+plan_roam ill see who i run into
+plan_follow ill stick with {name}
+plan_follow {name} ill back you up
+plan_follow with you {name}
+plan_follow got your back {name}
+plan_follow {name} lead the way, im behind you
+
+// An innocent bot saw {name} holding a traitor weapon, or someone in a disguise. The radio makes the call itself, this
+// only says why.
+kos_weapon {name} has a traitor weapon!
+kos_weapon {name} is holding a t weapon
+kos_weapon {name} has traitor gear
+kos_weapon why does {name} have that weapon
+kos_weapon {name} with a traitor gun, watch out
+kos_disguise someone in a disguise here
+kos_disguise theres someone disguised here
+kos_disguise no name on this guy, disguised
+kos_disguise disguised guy over here
+kos_disguise someone's wearing a disguise
+
+// Two bots talk: one asks {name} how it is going, the other answers in a good, bad or rude mood, and the first replies.
+dialog_hi hey {name}, how's it going
+dialog_hi {name} you good?
+dialog_hi how you doing {name}
+dialog_hi {name} hows your day
+dialog_hi sup {name}
+dialog_hi {name} you having fun?
+dialog_hi@tryhard {name} how's your round going
+dialog_good good, you?
+dialog_good not bad
+dialog_good pretty good actually
+dialog_good all good here
+dialog_good doing alright
+dialog_good good thanks
+dialog_good@nice great, thanks for asking
+dialog_bad been better
+dialog_bad meh
+dialog_bad kinda bored tbh
+dialog_bad not great
+dialog_bad could be better
+dialog_bad tired lol
+dialog_rude leave me alone
+dialog_rude not now
+dialog_rude why do you care
+dialog_rude dont talk to me
+dialog_rude go away {name}
+dialog_rude@hothead mind your own business
+dialog_ack_good nice
+dialog_ack_good same
+dialog_ack_good cool
+dialog_ack_good glad to hear
+dialog_ack_good nice nice
+dialog_ack_bad same tbh
+dialog_ack_bad rip
+dialog_ack_bad oof
+dialog_ack_bad hang in there
+dialog_ack_bad fair enough
+dialog_ack_rude ok then
+dialog_ack_rude jeez
+dialog_ack_rude sorry i asked
+dialog_ack_rude wow ok
+dialog_ack_rude someone's grumpy
+
+// Quick chat calls and answers a bot sometimes types instead of using the menu. alive_ask has to use a hear_alive
+// word, so other bots answer it. The others must not use hear_traitor, hear_suspicious or hear_innocent words.
+alive_ask life check
+alive_ask lc
+alive_ask anyone alive?
+alive_ask who's left?
+alive_ask whos alive
+alive_ask life check, who's left
+alive_ask anybody alive out there?
+alive_ask quick lc
+alive_yes here
+alive_yes still here
+alive_yes alive
+alive_yes yep
+alive_yes me
+alive_yes here, still kicking
+alive_yes still alive
+alive_yes present
+help_coming omw
+help_coming coming
+help_coming on my way
+help_coming hold on, coming
+help_coming where are you, coming
+help_coming omw hang on
+deny_me wasn't me
+deny_me what? no
+deny_me wrong guy
+deny_me lol no
+deny_me check the body, it wasn't me
+deny_me bro what
+deny_me that's not me
+with_player i'm with {name}
+with_player with {name}
+with_player sticking with {name}
+with_player me and {name} are together
+with_player going with {name}
+see_body body here
+see_body found a body
+see_body got a body over here
+see_body dead guy here
+see_body body
+see_body someone's dead over here

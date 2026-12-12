@@ -5,12 +5,18 @@
 // player may write in any of them. A traitor asks the traitor bots in team chat to follow them (hear_follow), to
 // stop (hear_stop), and makes the request for all of them (hear_everyone). A living player's message that names a
 // player and calls them a traitor (hear_traitor), suspicious (hear_suspicious) or innocent (hear_innocent) counts like
-// the matching quick chat call, unless it has a negation (hear_not). Case and punctuation do not matter. Words in
+// the matching quick chat call, unless it has a negation (hear_not). A message asking who is alive (hear_alive) counts
+// like the quick chat "Anyone still alive?", and bots answer it. Case and punctuation do not matter. Words in
 // Latin, Cyrillic or Greek letters match only as whole words, Chinese, Japanese and Korean words anywhere.
 //
 // The other keys are lines bots say when ttt_bot_chat_language is this language. Each key may have any number of
 // lines and a bot picks one at random. {name} becomes a player's name. An event with no lines here uses the English
 // ones. See bot_chat_english.txt for every key.
+//
+// A key may end in @hothead, @nice or @tryhard: lines for bots of that kind (an angry sort, a friendly one, one who
+// plays to win). Such a bot uses them a little over half the time, and the plain lines otherwise and in a language
+// that has none for it. An event always needs plain lines. Bots also type some lines in lower case, without the full
+// stop, or with a typo, in every language.
 
 hear_follow 跟我来
 hear_follow 跟我來
@@ -36,3 +42,11 @@ hear_innocent 清白
 hear_innocent 好人
 hear_not 不是
 hear_not 没有
+hear_alive 谁还活着
+hear_alive 誰還活著
+hear_alive 还有谁活着
+hear_alive 還有誰活著
+hear_alive 还剩谁
+hear_alive 還剩誰
+hear_alive 报个活
+hear_alive 報個活
