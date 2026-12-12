@@ -2219,7 +2219,7 @@
     "TTT_CROSSHAIR_STYLE_CIRCLE"                              "圆圈"
     "TTT_CROSSHAIR_STYLE_T"                                   "T 字"
     "TTT_CROSSHAIR_STYLE_SQUARE"                              "方形"
-    "TTT_CROSSHAIR_STYLE_QUADRANT"                            "四分圆"
+    "TTT_CROSSHAIR_STYLE_QUADRANT"                            "象限"
     "TTT_CROSSHAIR_STYLE_DOT"                                 "点"
     "TTT_CROSSHAIR_DOT"                                       "中心点"
     "TTT_CROSSHAIR_OUTLINE"                                   "黑色描边"

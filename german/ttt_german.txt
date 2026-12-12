@@ -867,7 +867,7 @@
     "TTT_COL_TOTAL"                                           "Gesamtpunktzahl"
     "TTT_SOMETHING"                                           "etwas"
     "TTT_SOMEONE"                                             "Jemand"
-    "TTT_MONSTER_NICKNAMED"                                   "%s der %s"
+    "TTT_MONSTER_NICKNAMED"                                   "%s (%s)"
     // Kill events
     "TTT_EV_BLOWUP"                                           "%s jagte sich selbst in die Luft"
     "TTT_EV_BLOWUP_TRAP"                                      "%s wurde durch %s in die Luft gejagt"

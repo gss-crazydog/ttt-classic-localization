@@ -213,7 +213,7 @@
     "TTT_DEATH_CAUSE_TELE"                                    "Emisiones de taquiones"
     "TTT_DEATH_CAUSE_OTHER"                                   "Desconocido"
     "TTT_SEARCH_MONSTER"                                      "Parece que un(a) %s lo mató."
-    "TTT_SEARCH_MONSTER_NICK"                                 "Parece que %s lo mató."
+    "TTT_SEARCH_MONSTER_NICK"                                 "Parece que %s acabó con su vida."
     "TTT_SEARCH_HEAD"                                         "La herida mortal fue un tiro en la cabeza. No le dio tiempo ni a gritar."
     "TTT_SEARCH_TIME"                                         "Murieron hace aproximadamente %s antes de que llevaras a cabo el registro."
     "TTT_SEARCH_DNA"                                          "Recoge una muestra del ADN del asesino con un escáner de ADN. La muestra se degradará dentro de aproximadamente %s."
@@ -875,7 +875,7 @@
     "TTT_COL_TOTAL"                                           "Puntos totales"
     "TTT_SOMETHING"                                           "algo"
     "TTT_SOMEONE"                                             "Alguien"
-    "TTT_MONSTER_NICKNAMED"                                   "%s, el %s"
+    "TTT_MONSTER_NICKNAMED"                                   "%s (%s)"
     // Kill events
     "TTT_EV_BLOWUP"                                           "%s se voló por los aires"
     "TTT_EV_BLOWUP_TRAP"                                      "%s voló por los aires a manos de %s"
